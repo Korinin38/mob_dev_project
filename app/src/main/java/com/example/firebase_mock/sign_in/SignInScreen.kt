@@ -48,3 +48,9 @@ fun SignInSubScreen(
 fun SignInScreenPreview() {
     SignInScreen()
 }
+
+@Preview
+@Composable
+fun SignInSubScreenPreview() {
+    SignInSubScreen("stub_name")
+}
