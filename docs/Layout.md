@@ -1,0 +1,1 @@
+https://www.figma.com/design/IezPpKuTVYctv1ZMgxsHmt/FantasyChatApplication
